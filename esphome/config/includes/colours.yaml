@@ -1,0 +1,40 @@
+# Base Colours
+color_white: 0xFFFFFF
+color_black: 0x000000
+color_grey_dark_7: 0x777777
+color_grey_dark_8: 0x888888
+color_grey_light: 0xAAAAAA
+color_dark_green: 0x4CAF50
+color_light_green: 0xA6E3A1
+color_soft_blue: 0x89B4FA
+# Neutrals (modern UI greys)
+color_grey_1: 0x1E1E2E # rich dark grey
+color_grey_2: 0x313244 # headers / frames
+color_grey_3: 0x45475A # muted text
+color_grey_4: 0x585B70 # border grey
+color_grey_5: 0x6C7086 # secondary text
+# Green Palette (success / good status)
+color_green_mid: 0x7FD48C
+color_green_dark: 0x388E3C
+color_green_neon: 0xB9F6CA # highlight/meter glow
+# Blue Palette (info / network / Wi-Fi pages)
+color_blue_mid: 0x5A8EF2
+color_blue_dark: 0x1E40A5
+color_blue_cyan: 0x74C7EC
+# Yellow/Amber (warnings, brightness indicators)
+color_yellow: 0xF9E2AF
+color_amber: 0xFBBF24
+color_gold: 0xE5C07B
+# Orange (temperature, sunset, minor alerts
+color_orange: 0xF5A97F
+color_orange_dark: 0xC77700
+# Red (errors, offline, critical status)
+color_red_soft: 0xF38BA8
+color_red: 0xEF5350
+color_red_dark: 0xB3261E
+# Purple ( Accent, Highlight )
+color_purple_soft: 0xCBA6F7
+color_purple: 0xA66FF0
+color_purple_dark: 0x6D28D9
+# HomeAssistant Blue
+color_ha_blue: 0x41BDF5
